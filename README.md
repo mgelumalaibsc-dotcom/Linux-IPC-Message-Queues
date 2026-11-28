@@ -89,7 +89,7 @@ int main()
 
 
 ## OUTPUT
-<img width="776" height="386" alt="Screenshot from 2026-02-13 11-44-18" src="https://github.com/user-attachments/assets/8e7965c1-da16-4e4d-8953-8544371dc077" />
+<img width="615" height="267" alt="image" src="https://github.com/user-attachments/assets/31d953c4-0131-4c4a-ba2c-e1acd09a8881" />
 
 
 
